@@ -6,7 +6,6 @@ from flask_restful import Resource, Api
 
 from test_similarity import SimilarityHelper
 
-
 app = Flask(__name__)
 api = Api(app)
 
