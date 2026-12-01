@@ -19,7 +19,7 @@ logger.setLevel(logging.INFO)
 parser = reqparse.RequestParser()
 parser.add_argument('text', type=str)
 parser.add_argument('raw_text', type=str)
-parser.add_argument('message', type=str)
+# parser.add_argument('message', type=str)
 
 class SimilarityApi(Resource):
     similarity_model = SimilarityHelper()
