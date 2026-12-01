@@ -6,7 +6,6 @@ from flask_restful import Resource, Api
 
 from test_similarity import SimilarityHelper
 
-
 app = Flask(__name__)
 api = Api(app)
 
@@ -20,7 +19,7 @@ logger.setLevel(logging.INFO)
 parser = reqparse.RequestParser()
 parser.add_argument('text', type=str)
 parser.add_argument('raw_text', type=str)
-parser.add_argument('message', type=str)
+# parser.add_argument('message', type=str)
 
 class SimilarityApi(Resource):
     similarity_model = SimilarityHelper()
