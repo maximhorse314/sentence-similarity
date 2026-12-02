@@ -1,11 +1,6 @@
 import re
 import numpy as np
 
-'''
-@authors:techbossmb
-@date: 06/01/2017
-'''
-
 def clean_str(sentence):
 	"""
 	replaces special characters and tokens
